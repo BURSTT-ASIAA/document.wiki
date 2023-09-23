@@ -1,7 +1,8 @@
 # Sun Fringe and Tsys
 ## 2023-06-24
-![all_freq_coeff2d](https://github.com/BURSTT-ASIAA/document/assets/28125085/883463d0-7fc4-4037-81d4-3ff59ba73971)
-![all_freq_tsys2d](https://github.com/BURSTT-ASIAA/document/assets/28125085/6db4b984-4761-4865-a7d3-3622870b81f0)
+![all_freq_coeff2d](https://github.com/BURSTT-ASIAA/document/assets/28125085/3a907d2f-bc08-41de-a0db-7bc0140f70e7)
+![all_freq_tsys2d](https://github.com/BURSTT-ASIAA/document/assets/28125085/727fe02a-5613-46c9-84d7-72bd4031e0d6)
+
 
 
 # Geolocation
